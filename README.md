@@ -2,6 +2,8 @@
 # Install and Configuration
 
 1. RPM Install
+Change the name of `pce.rpm` and `ui.rpm` to the right files.
+
 ```
 sudo rpm -ivh /tmp/pce.rpm /tmp/ui.rpm
 ```
